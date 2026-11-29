@@ -8,14 +8,14 @@ if __name__ == "__main__":
   
   server.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
   
-  server.bind(("127.0.0.1",8443))
+  server.bind(("0.0.0.0",8443))
   
   server.listen()
 
-with ThreadPoolExecutor(max_workers=10) as exe:
+  with ThreadPoolExecutor(max_workers=10) as exe:
+    
+    while True:
   
-  while True:
-
-    connectServer, serverAddress = server.accept()
-  
-    exe.submit(handle_requests, connectServer,serverAddress)
+      connectServer, serverAddress = server.accept()
+    
+      exe.submit(handle_requests, connectServer,serverAddress)
