@@ -1,0 +1,19 @@
+<!DOCTYPE html><html>
+    <body>
+        <h1>
+            JavaScript can also change the value of the image's source attribute.
+        </h1>
+
+        <p>The image changes because the buttons update the images' source attribute value.</p>
+
+        <button type="button" onclick="document.getElementById('MyImage').src = 'images.jpg'">
+            Open
+        </button>
+
+        <img id="MyImage" src="images.jpg" style="width: 100px;">
+
+        <button type="button" onclick="document.getElementById('MyImage').src = 'image.jpg'">
+            Close
+        </button> 
+    </body>
+</html>
