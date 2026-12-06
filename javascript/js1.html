@@ -1,15 +1,16 @@
 <!DOCTYPE html>
-  <html>
-    <body>
-      <h1>
-        My first JavaScript.
-      </h1>
+<html>
+  <body>
+    <h1>Mysterious Door!</h1>
 
-      <button type='button' onclick="document.getElementById('demo').innerHTML = Date()">
-        Click me to display Date and Time.
-      </button>
+    <button type="button" onclick="document.getElementById('door').src = 'door_closed_100px.png'">
+      Close the door.
+    </button>
+
+    <button type="button" onclick="document.getElementById('door').src = 'door_open_100px.png'">
+      Open the door.
+    </button>
+    <img id = 'door' src="door_closed_100px.png" width="400px">
       
-      <p id="demo"></p>
-      
-    </body>
+  </body>
 </html>
