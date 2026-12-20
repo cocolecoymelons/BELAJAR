@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html>
-  <head lang="en">
+<html lang="en">
+  <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="A profile.">
     <title>Profile</title>
+  </head>
     <body>
       <header>
         <h1>ABOUT COCOLECOYNUT</h1>
@@ -23,25 +24,27 @@
 
         <table border="1">
           <thead><tr><th>Id</th><th>My other hobbies</th></tr></thead>
-          <tbody><tr><td>1</td><td>Workout</td></tr></tbody>
-          <tbody><tr><td>2</td><td>Playing chess</td></tr></tbody>
-          <tbody><tr><td>3</td><td>Reading books and collecting them</td></tr></tbody>
-          <tbody><tr><td>4</td><td>Playing basketball, soccer, and badminton.</td></tr></tbody>
-          <tbody><tr><td>5</td><td>Singing</td></tr></tbody>
-          <tbody><tr><td>6</td><td>Playing games</td></tr></tbody>
-          <tbody><tr><td>7</td><td>Writing stories</td></tr></tbody>
-          <tbody><tr><td>8</td><td>Studying various fields of knowledge</td></tr></tbody>
-          <tbody><tr><td>9</td><td>Learning new languages</td></tr></tbody>
+          <tbody>
+            <tr><td>1</td><td>Workout</td></tr>
+            <tr><td>2</td><td>Playing chess</td></tr>
+            <tr><td>3</td><td>Reading books and collecting them</td></tr>
+            <tr><td>4</td><td>Playing basketball, soccer, and badminton.</td></tr>
+            <tr><td>5</td><td>Singing</td></tr>
+            <tr><td>6</td><td>Playing games</td></tr>
+            <tr><td>7</td><td>Writing stories</td></tr>
+            <tr><td>8</td><td>Studying various fields of knowledge</td></tr>
+            <tr><td>9</td><td>Learning new languages</td></tr>
+          </tbody>
         </table>
         <section>
 
           <p>Answer these questions below correctly.</p>
           <p>Anyone who gets a perfect score will have a free tour on my secret lab.</p>
 
-          <form>
+          <form action="thankyou.html">
 
             <label for="Name">Insert your name</label>
-            <textarea id="Name" name="name" rows="1"></textarea><br>
+            <input type="text" id="Name" name="name" required><br>
 
             <p>1.How old is Cocolecoynut?</p><br>
             <label><input type="radio" name="q1" value="32">32</label>
@@ -50,7 +53,7 @@
             <label><input type="radio" name="q1" value="xyz">xyz</label><br>
             <label><input type="radio" name="q1" value="NoInformation">There is no information about that</label>
 
-            <p>2.Which off of follwoing is not Cocolecoynut's hobby?</p><br>
+            <p>2.Which off the following is not Cocolecoynut's hobby?</p><br>
             <label><input type="radio" name="q2" value="Studying mathematics">Studying mathematics</label>
             <label><input type="radio" name="q2" value="Playing chest">Playing chest</label><br>
             <label><input type="radio" name="q2" value="Singing">Singing</label>
@@ -65,8 +68,8 @@
             <label><input type="radio" name="q3" value="Salamander">Salamander</label><br>
 
             <p>4.What is Cocolecoynut currently doing?</p>
-            <label for="q5">Answer:</label>
-            <select id="question_5" name="q5">
+            <label for="q4">Answer:</label>
+            <select id="q4" name="q4">
               <option value="Workout">Working out in the gym</option>
               <option value="Reading books">Reading books</option>
               <option value="Playing games">Playing games</option>
@@ -76,11 +79,11 @@
             </select>
 
             <p>5.Which one is not mentioned in the profile?</p>
-            <label><input type="checkbox" name="q6" value="Real name">Cocolecoynut's real name</label><br>
-            <label><input type="checkbox" name="q6" value="Hate things">Things Cocolecoynut hates</label><br>
-            <label><input type="checkbox" name="q6" value="Age">Cocolecoynut's age</label><br>
-            <label><input type="checkbox" name="q6" value="Parents">Cocolecoynut's mention his parents</label><br>
-            <label><input type="checkbox" name="q6" value="Crush name">Cocolecoynut's mention his crush's name</label>
+            <label><input type="checkbox" name="q5" value="Real name">Cocolecoynut's real name</label><br>
+            <label><input type="checkbox" name="q5" value="Hate things">Things Cocolecoynut hates</label><br>
+            <label><input type="checkbox" name="q5" value="Age">Cocolecoynut's age</label><br>
+            <label><input type="checkbox" name="q5" value="Parents">Cocolecoynut's mention his parents</label><br>
+            <label><input type="checkbox" name="q5" value="Crush name">Cocolecoynut's mention his crush's name</label>
             <br>
             <br>
             <button type="submit">Submit my answer!</button>
@@ -90,5 +93,4 @@
         </section>
       </main>
     </body>
-  </head>
 </html>
