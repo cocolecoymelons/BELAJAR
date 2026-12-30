@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>js8.html</title>
+    </head>
+    <body>
+        <main>
+            <p>Hello World!</p>
+            <div id="id1">
+                <b>Hello World</b> <span style="display: none;">mypasswordid</span>
+            </div>
+            <button type="button" onclick="getter()">Getter</button>
+
+            <br>
+
+            <button onclick="innerhtml()">innerhtml</button>
+            <button onclick="innertext()">innertext</button>
+
+            <script>
+                const value = document.getElementById('id1')
+                function getter() {
+                    console.log('innerHTML:', value.innerHTML)
+                    console.log('innerText:', value.innerText)
+                }
+
+                function innerhtml() {
+                    value.innerHTML = "<i>This text will be shown by innerHTMl, but not from innerText, and this text will be shown in italics.<i>"
+                }
+                function innertext() {
+                    value.innerText = "<i>This text will be shown by innerHTMl, but not from innerText.<i>"
+                }
+            </script>
+        </main>
+    </body>
+</html>
